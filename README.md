@@ -57,14 +57,9 @@ Meu primeiro projeto Front-end	Publicar, documentar e melhorar
 <p>Estilização e responsividade:	React</p>
 <p></p>
 
-<img alt="galaga" src="pacman-contribution-graph">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="/anaxzh/anaxzh/blob/pacman-output/pacman-contribution-graph-dark.svg?raw=true">
-  <source media="(prefers-color-scheme: light)" srcset="/anaxzh/anaxzh/blob/pacman-output/pacman-contribution-graph.svg?raw=true">
+<div align="center">
   <img alt="galaga contribution graph" src="https://raw.githubusercontent.com/anaxzh/anaxzh/refs/heads/pacman-output/galaga-contribution-graph.svg">
-</picture>
-
+</div>
 
   <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1&pause=999999&color=D98EAA&center=false&vCenter=true&width=300&lines=Particular" />
 
