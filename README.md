@@ -34,12 +34,14 @@ Meu primeiro projeto Front-end	Publicar, documentar e melhorar
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anaxzh&layout=compact&hide_border=true&title_color=DB8EAA&text_color=6F6870&bg_color=FFF9FB" />
 </div>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1&pause=999999&color=D98EAA&center=false&vCenter=true&width=300&lines=Linguagens+mais+usadas" />
-</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1&pause=999999&color=D98EAA&center=false&vCenter=true&width=300&lines=Programas+e+linguagens+que+eu+uso+/+aprendendo" />
+  <p><div align="center">
+  <img height="180em" src="https://vercel.app"/>
+  <img height="180em" src="https://vercel.app"/>
+</div>
+</p>
 </p>
 <div data-importer="techs" align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
