@@ -1,4 +1,4 @@
-<div align="center"><img src="[assets/banner-rosa.webp](https://i.pinimg.com/736x/59/f1/cf/59f1cf003f14933bf3fb0518e8cf31ec.jpg)" alt="Banner de buda" width="100%" />
+<div align="center"><img src="https://i.pinimg.com/736x/59/f1/cf/59f1cf003f14933bf3fb0518e8cf31ec.jpg" alt="Banner de buda" width="100%" />
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1100&color=DB8EAA&center=true&vCenter=true&width=650&lines=Estudante+de+Front-end;melhore+evolua+e+transcenda+c%C3%B3digo;HTML+%7C+CSS+%7C+JavaScript+em+aprendizado" alt="Animação de digitação" />
 </a><p>
@@ -27,7 +27,7 @@ Meu primeiro projeto Front-end	Publicar, documentar e melhorar
 
 </div>Quando os projetos estiverem no ar, este espaço será atualizado com cards, tecnologias utilizadas e links para demonstrações e repositórios.
 📊 GitHub em números
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true&rank_icon=github&title_color=DB8EAA&icon_color=DB8EAA&text_color=6F6870&bg_color=FFF9FB" alt="Estatísticas do GitHub" />
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=anaxzh&show_icons=true&hide_border=true&rank_icon=github&title_color=DB8EAA&icon_color=DB8EAA&text_color=6F6870&bg_color=FFF9FB" alt="Estatísticas do GitHub" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&title_color=DB8EAA&text_color=6F6870&bg_color=FFF9FB" alt="Linguagens mais usadas" />
 <img src="https://streak-stats.demolab.com?user=SEU_USUARIO&hide_border=true&background=FFF9FB&ring=DB8EAA&fire=DB8EAA&currStreakLabel=6F6870&sideLabels=6F6870&dates=8A828A" alt="Sequência de contribuições" /></div> Minha atividade
 <div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&bg_color=fff9fb&color=6f6870&line=db8eaa&point=c66f91&area=true&hide_border=true" width="100%" alt="Gráfico de atividade no GitHub" /></div>🏆 Conquistas
