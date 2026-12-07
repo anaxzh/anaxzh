@@ -1,12 +1,11 @@
 <div align="center"><img src="https://i.pinimg.com/736x/59/f1/cf/59f1cf003f14933bf3fb0518e8cf31ec.jpg" alt="Banner de buda" width="100%" />
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=bebas+neue&pause=1000&color=F75BBA&width=435&lines=melhorando%2C+evoluindo+e+transcendendo;HTML+%7C+CSS+%7C+JavaScript+em+aprendizado" alt="Typing SVG" /></a><p>
   <p>
-  <img src="https://img.shields.io/badge/STATUS-aprendendo%20e%20construindo-D98EAA?style=flat-square" />
-  <img src="https://img.shields.io/badge/FOCO-Front%2Dend-D98EAA?style=flat-square" />
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Aprendendo%20e%20construindo-D98EAA?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Front--end-34323A?style=for-the-badge&logoColor=white" />
 </p>
-  
-  <img src="https://img.shields.io/badge/STATUS-aprendendo%20e%20construindo-D98EAA?style=flat-square" />
-  <img src="https://img.shields.io/badge/FOCO-Front--end-34323A?style=flat-square" />
 </p></div>✦ Sobre mim
 Oi! Eu me chamo Ana Carolina Teixeira Barboza, e conhecida como "oceannac". Sou estudante e iniciante na área de programação, estou aprendendo HTML, CSS, JavaScript, Node.js, React e trabalhando com Front-end.
 
