@@ -18,14 +18,15 @@ Oi! Eu me chamo Ana Carolina Teixeira Barboza, e conhecida como "oceannac". Sou 
 Gosto de aprender na prática, entender como as coisas funcionam e transformar ideias em interfaces. No momento, estou fortalecendo minha base em HTML e CSS e dando os próximos passos com JavaScript, Node.js e React.
 
 Como estou no começo, ainda erro muito, e muitas vezes não compreendo oq estou codando — e sinceramente, tudo bem. Quero aprender a construir projetos bem feitos do zero,, evoluir um pouco a cada código e compartilhar esse processo por aqui.
-Um commit de cada vez.
+<p></p>
+<strong>Um commit de cada vez.</strong>
 </div>
 <p></p>
 <p align="left">
-✿ Projetos
+🖥️ Projetos
 Ainda não publiquei meus primeiros projetos — esta seção vai ser atualizada conforme eu for criando e aprendendo.
-<div align="center">Em construção, Próximo passo:
-Meu primeiro projeto Front-end	Publicar, documentar e melhorar
+  <p align="center">EM CONSTRUÇÃO
+  </p>
 </p>
 <p></p>
 </div>Quando os projetos estiverem no ar, este espaço será atualizado com cards, links para demonstrações e repositórios.
