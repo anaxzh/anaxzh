@@ -9,9 +9,12 @@
 <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1&pause=999999&color=D98EAA&width=300&lines=Sobre+mim" />
 
 </p></div>
+
 <div align="left">
 
-<img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1&pause=999999&color=D98EAA&vCenter=true&width=300&lines=Sobre+mim" />
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1&pause=999999&color=D98EAA&center=false&vCenter=true&width=300&lines=Sobre+mim" />
+</p>
 
 Oi! Eu me chamo Ana Carolina Teixeira Barboza, e conhecida como "oceannac". Sou estudante e iniciante na área de programação, estou aprendendo HTML, CSS, JavaScript, Node.js, React e trabalhando com Front-end.
 
@@ -55,7 +58,8 @@ Meu primeiro projeto Front-end	Publicar, documentar e melhorar
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anaxzh&layout=compact&hide_border=true&title_color=DB8EAA&text_color=6F6870&bg_color=FFF9FB" />
 </div>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&title_color=DB8EAA&text_color=6F6870&bg_color=FFF9FB" alt="Linguagens mais usadas" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anaxzh&layout=compact&hide_border=true&title_color=DB8EAA&text_color=6F6870&bg_color=FFF9FB" alt="Linguagens mais usadas" />
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=anaxzh&hide_border=true&background=FFF9FB&ring=DB8EAA&fire=DB8EAA&currStreakLabel=6F6870&sideLabels=6F6870&dates=8A828A" />
