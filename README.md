@@ -31,12 +31,32 @@ Meu primeiro projeto Front-end	Publicar, documentar e melhorar
 
 </div>Quando os projetos estiverem no ar, este espaço será atualizado com cards, tecnologias utilizadas e links para demonstrações e repositórios.
 📊 GitHub em números
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=anaxzh&show_icons=true&hide_border=true&rank_icon=github&title_color=DB8EAA&icon_color=DB8EAA&text_color=6F6870&bg_color=FFF9FB" alt="Estatísticas do GitHub" />
+
+<div align="center">
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,react&theme=light" />
+</div>
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anaxzh&layout=compact&hide_border=true&title_color=DB8EAA&text_color=6F6870&bg_color=FFF9FB" />
+</div>
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&title_color=DB8EAA&text_color=6F6870&bg_color=FFF9FB" alt="Linguagens mais usadas" />
-<img src="https://streak-stats.demolab.com?user=SEU_USUARIO&hide_border=true&background=FFF9FB&ring=DB8EAA&fire=DB8EAA&currStreakLabel=6F6870&sideLabels=6F6870&dates=8A828A" alt="Sequência de contribuições" /></div> Minha atividade
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&bg_color=fff9fb&color=6f6870&line=db8eaa&point=c66f91&area=true&hide_border=true" width="100%" alt="Gráfico de atividade no GitHub" /></div>🏆 Conquistas
-<div align="center"><img src="https://github-profile-trophy.vercel.app/?username=SEU_USUARIO&theme=flat&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="Troféus do GitHub" /></div>🐍 Contributions
-<div align="center"><img src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/snake.svg" alt="Animação da cobrinha percorrendo as contribuições" /></div>☁️ Além do código
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=anaxzh&hide_border=true&background=FFF9FB&ring=DB8EAA&fire=DB8EAA&currStreakLabel=6F6870&sideLabels=6F6870&dates=8A828A" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anaxzh&bg_color=fff9fb&color=6f6870&line=db8eaa&point=c66f91&area=true&hide_border=true" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=anaxzh&theme=flat&no-frame=true&no-bg=true&row=1&column=6" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/anaxzh/anaxzh/output/github-contribution-grid-snake.svg" alt="Animação das contribuições" />
+</div>
 Tenho 18 anos, já fui muito viciada em fazer vários cursos, creio que possuo uns 20 certificados. sou faixa preta internacional de taekwondo, e competia bastante quando praticava. Gosto de ser desenrolada em tudo, se eu não sei de algo, eu pesquiso, tento aprender, e pergunto. Tenho Grey's anatomy como minha série de conforto. Adoro a complexibilidade o desenvolvimento dos personagens.
 Onde me encontrar
 <div align="center"><a href="https://www.instagram.com/oceannac_/" target="_blank">
