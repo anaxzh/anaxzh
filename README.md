@@ -1,10 +1,6 @@
 <div align="center"><img src="https://i.pinimg.com/736x/59/f1/cf/59f1cf003f14933bf3fb0518e8cf31ec.jpg" alt="Banner de buda" width="100%" />
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=bebas+neue&pause=1000&color=F75BBA&width=435&lines=melhorando%2C+evoluindo+e+transcendendo;HTML+%7C+CSS+%7C+JavaScript+em+aprendizado" alt="Typing SVG" /></a><p>
   <p>
-
-<p align="center">
-<img src="https://i.pinimg.com/736x/59/f1/cf/59f1cf003f14933bf3fb0518e8cf31ec.jpg" alt="Banner de Buda" width="100%" />
-
 <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1000&pause=1000&color=D98EAA&center=true&vCenter=true&width=600&lines=melhorando%2C+evoluindo+e+transcendendo;HTML+%7C+CSS+%7C+JavaScript+em+aprendizado" />
   <p>
   <img src="https://img.shields.io/badge/Aprendendo%20e%20construindo-D98EAA?style=for-the-badge" />
