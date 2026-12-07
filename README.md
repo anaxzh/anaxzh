@@ -5,9 +5,6 @@
   <img src="https://img.shields.io/badge/Aprendendo%20e%20construindo-D98EAA?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Front--end-34323A?style=for-the-badge" />
 </p>
-<div align="left">
-<img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1&pause=999999&color=D98EAA&width=300&lines=Sobre+mim" />
-
 </p></div>
 
 <div align="left">
@@ -23,7 +20,23 @@ Gosto de aprender na prática, entender como as coisas funcionam e transformar i
 Como estou no começo, ainda erro muito, e muitas vezes não compreendo oq estou codando — e sinceramente, tudo bem. Quero aprender a construir projetos bem feitos do zero,, evoluir um pouco a cada código e compartilhar esse processo por aqui.
 Um commit de cada vez.
 </div>
-⌘ Tecnologias & estudos
+<p></p>
+<p align="left">
+✿ Projetos
+Ainda não publiquei meus primeiros projetos — esta seção vai ser atualizada conforme eu for criando e aprendendo.
+<div align="center">🌱 Em construção	✨ Próximo passo
+Meu primeiro projeto Front-end	Publicar, documentar e melhorar
+</p>
+<p></p>
+</div>Quando os projetos estiverem no ar, este espaço será atualizado com cards, links para demonstrações e repositórios.
+📊 GitHub em números
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anaxzh&layout=compact&hide_border=true&title_color=DB8EAA&text_color=6F6870&bg_color=FFF9FB" />
+</div>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anaxzh&layout=compact&hide_border=true&title_color=DB8EAA&text_color=6F6870&bg_color=FFF9FB" alt="Linguagens mais usadas" />
+
 <div data-importer="techs" align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
   <img width="12" />
@@ -44,23 +57,6 @@ Um commit de cada vez.
 Explorando: JavaScript.
 Estruturação de páginas	Node.js
 Estilização e responsividade:	React
-
-
-✿ Projetos
-Ainda não publiquei meus primeiros projetos — esta seção vai ser atualizada conforme eu for criando e aprendendo.
-<div align="center">🌱 Em construção	✨ Próximo passo
-Meu primeiro projeto Front-end	Publicar, documentar e melhorar
-
-
-</div>Quando os projetos estiverem no ar, este espaço será atualizado com cards, links para demonstrações e repositórios.
-📊 GitHub em números
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anaxzh&layout=compact&hide_border=true&title_color=DB8EAA&text_color=6F6870&bg_color=FFF9FB" />
-</div>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anaxzh&layout=compact&hide_border=true&title_color=DB8EAA&text_color=6F6870&bg_color=FFF9FB" alt="Linguagens mais usadas" />
-
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=anaxzh&hide_border=true&background=FFF9FB&ring=DB8EAA&fire=DB8EAA&currStreakLabel=6F6870&sideLabels=6F6870&dates=8A828A" />
 </div>
