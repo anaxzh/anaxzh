@@ -31,19 +31,10 @@ Meu primeiro projeto Front-end	Publicar, documentar e melhorar
 </div>Quando os projetos estiverem no ar, este espaço será atualizado com cards, links para demonstrações e repositórios.
 📊 GitHub em números
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anaxzh&layout=compact&hide_border=true&title_color=DB8EAA&text_color=6F6870&bg_color=FFF9FB" />
-</div>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1&pause=999999&color=D98EAA&center=false&vCenter=true&width=300&lines=Programas+e+linguagens+que+eu+uso+/+aprendendo" />
-  <p><div align="center">
-  <img height="180em" src="https://vercel.app"/>
-  <img height="180em" src="https://vercel.app"/>
-</div>
+  <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=20&duration=1&pause=999999&color=D98EAA&left=false&vLeft=true&width=200&lines=Programas+e+linguagens+que+eu+estou+aprendendo" />
 </p>
-</p>
-<div data-importer="techs" align="center">
+</p><div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
@@ -60,26 +51,14 @@ Meu primeiro projeto Front-end	Publicar, documentar e melhorar
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
   <p align="left">
-</div>Em prática: HTML e CSS.
+</div><p>Em prática: HTML e CSS.</p>
 <p>Explorando: JavaScript.</p>
 <p>Estruturação de páginas	Node.js</p>
 <p>Estilização e responsividade:	React</p>
+<p></p>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=anaxzh&hide_border=true&background=FFF9FB&ring=DB8EAA&fire=DB8EAA&currStreakLabel=6F6870&sideLabels=6F6870&dates=8A828A" />
-</div>
+  <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1&pause=999999&color=D98EAA&center=false&vCenter=true&width=300&lines=Particular" />
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anaxzh&bg_color=fff9fb&color=6f6870&line=db8eaa&point=c66f91&area=true&hide_border=true" width="100%" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=anaxzh&theme=flat&no-frame=true&no-bg=true&row=1&column=6" width="100%" />
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/anaxzh/anaxzh/output/github-contribution-grid-snake.svg" alt="Animação das contribuições" />
-</div>
 Tenho 18 anos, já fui muito viciada em fazer vários cursos, creio que possuo uns 20 certificados. sou faixa preta internacional de taekwondo, e competia bastante quando praticava. Gosto de ser desenrolada em tudo, se eu não sei de algo, eu pesquiso, tento aprender, e pergunto. Tenho Grey's anatomy como minha série de conforto. Adoro a complexibilidade o desenvolvimento dos personagens.
 Onde me encontrar
 <div align="center"><a href="https://www.instagram.com/oceannac_/" target="_blank">
