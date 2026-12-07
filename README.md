@@ -73,6 +73,6 @@ Onde me encontrar
   <img src="https://img.shields.io/badge/LinkedIn-adicionar%20link-34323A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a></div><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&customColorList=24&section=footer" width="100%" />Obrigada por passar por aqui!
   
-<sub><img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1000&pause=1000&color=D98EAA&center=true&vCenter=true&width=600&lines=melhore%2C+evolue+e+transcenda;HTML+%7C+CSS+%7C" />
+<sub><img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1000&pause=1000&color=D98EAA&center=true&vCenter=true&width=600&lines=melhore%2C+evolue+e+transcenda" />
 </sub>
 </div>
