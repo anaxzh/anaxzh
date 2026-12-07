@@ -31,7 +31,7 @@ Ainda não publiquei meus primeiros projetos — esta seção vai ser atualizada
 <p></p>
 </div>Quando os projetos estiverem no ar, este espaço será atualizado com cards, links para demonstrações e repositórios.
 📊 GitHub em números
-
+<p></p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1&pause=999999&color=D98EAA&left=false&vLeft=true&width=900&lines=Programas+e+linguagens+que+eu+estou+aprendendo" />
 </p>
