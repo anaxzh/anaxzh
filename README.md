@@ -3,12 +3,16 @@
   <p>
 
 <p align="center">
-  
-  <img src="https://img.shields.io/badge/Aprendendo%20e%20construindo-D98EAA?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Front--end-34323A?style=for-the-badge&logoColor=white" />
-    <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1&pause=999999&color=D98EAA&left=true&left=true&width=300&lines=Sobre+mim" />
-    
+<img src="https://i.pinimg.com/736x/59/f1/cf/59f1cf003f14933bf3fb0518e8cf31ec.jpg" alt="Banner de Buda" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1000&pause=1000&color=D98EAA&center=true&vCenter=true&width=600&lines=melhorando%2C+evoluindo+e+transcendendo;HTML+%7C+CSS+%7C+JavaScript+em+aprendizado" />
+  <p>
+  <img src="https://img.shields.io/badge/Aprendendo%20e%20construindo-D98EAA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Front--end-34323A?style=for-the-badge" />
 </p>
+<div align="left">
+<img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1&pause=999999&color=D98EAA&width=300&lines=Sobre+mim" />
+
 </p></div>✦ Sobre mim
 Oi! Eu me chamo Ana Carolina Teixeira Barboza, e conhecida como "oceannac". Sou estudante e iniciante na área de programação, estou aprendendo HTML, CSS, JavaScript, Node.js, React e trabalhando com Front-end.
 
