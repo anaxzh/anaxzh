@@ -4,7 +4,7 @@
 
 <p align="center">
   
-  <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1&pause=999999&color=D98EAA&center=true&vCenter=true&width=300&lines=Sobre+mim" />
+  <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1&pause=999999&color=D98EAA&left=true&left=true&width=300&lines=Sobre+mim" />
   
   <img src="https://img.shields.io/badge/Aprendendo%20e%20construindo-D98EAA?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Front--end-34323A?style=for-the-badge&logoColor=white" />
