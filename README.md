@@ -17,10 +17,26 @@ Como estou no começo, ainda erro muito, e muitas vezes não compreendo oq estou
 Um commit de cada vez.
 
 ⌘ Tecnologias & estudos
-<div align="center"><img src="https://skillicons.dev/icons?i=html,css,js,nodejs,react&theme=light" alt="HTML, CSS, JavaScript, Node.js e React" /></div>Em prática	Explorando
-HTML · CSS	JavaScript
+<div data-importer="techs" align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
+</div>Em prática: HTML e CSS.
+Explorando: JavaScript.
 Estruturação de páginas	Node.js
-Estilização e responsividade	React
+Estilização e responsividade:	React
 
 
 ✿ Projetos
@@ -29,15 +45,10 @@ Ainda não publiquei meus primeiros projetos — esta seção vai ser atualizada
 Meu primeiro projeto Front-end	Publicar, documentar e melhorar
 
 
-</div>Quando os projetos estiverem no ar, este espaço será atualizado com cards, tecnologias utilizadas e links para demonstrações e repositórios.
+</div>Quando os projetos estiverem no ar, este espaço será atualizado com cards, links para demonstrações e repositórios.
 📊 GitHub em números
 
 <div align="center">
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,react&theme=light" />
-</div>
-
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anaxzh&layout=compact&hide_border=true&title_color=DB8EAA&text_color=6F6870&bg_color=FFF9FB" />
 </div>
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&title_color=DB8EAA&text_color=6F6870&bg_color=FFF9FB" alt="Linguagens mais usadas" />
@@ -65,5 +76,7 @@ Onde me encontrar
 <a href="https://www.linkedin.com/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-adicionar%20link-34323A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a></div><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&customColorList=24&section=footer" width="100%" />Obrigada por passar por aqui!
-<sub>melhorando, evoluindo e transcendendo</sub>
+  
+<sub><img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1000&pause=1000&color=D98EAA&center=true&vCenter=true&width=600&lines=melhore%2C+evolue+e+transcenda;HTML+%7C+CSS+%7C" />
+</sub>
 </div>
