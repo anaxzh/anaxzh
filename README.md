@@ -1,6 +1,6 @@
 <div align="center"><img src="https://i.pinimg.com/736x/59/f1/cf/59f1cf003f14933bf3fb0518e8cf31ec.jpg" alt="Banner de buda" width="100%" />
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1100&color=DB8EAA&center=true&vCenter=true&width=650&lines=Estudante+de+Front-end;melhore+evolua+e+transcenda+c%C3%B3digo;HTML+%7C+CSS+%7C+JavaScript+em+aprendizado" alt="Animação de digitação" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1100&color=DB8EAA&center=true&vCenter=true&width=650&lines;melhore+evolua+e+transcenda;HTML+%7C+CSS+%7C+JavaScript+em+aprendizado" alt="Animação de digitação" />
 </a><p>
   <img src="https://img.shields.io/badge/STATUS-aprendendo%20e%20construindo-D98EAA?style=flat-square" />
   <img src="https://img.shields.io/badge/FOCO-Front--end-34323A?style=flat-square" />
