@@ -35,7 +35,8 @@ Meu primeiro projeto Front-end	Publicar, documentar e melhorar
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anaxzh&layout=compact&hide_border=true&title_color=DB8EAA&text_color=6F6870&bg_color=FFF9FB" />
 </div>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anaxzh&layout=compact&hide_border=true&title_color=DB8EAA&text_color=6F6870&bg_color=FFF9FB" alt="Linguagens mais usadas" />
+<img height="165" src="https://vercel.app" alt="Linguagens mais usadas" />
+
 
 <div data-importer="techs" align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
@@ -53,10 +54,12 @@ Meu primeiro projeto Front-end	Publicar, documentar e melhorar
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
+  <p align="left">
 </div>Em prática: HTML e CSS.
-Explorando: JavaScript.
-Estruturação de páginas	Node.js
-Estilização e responsividade:	React
+<p>Explorando: JavaScript.</p>
+<p>Estruturação de páginas	Node.js</p>
+<p>Estilização e responsividade:	React</p>
+
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=anaxzh&hide_border=true&background=FFF9FB&ring=DB8EAA&fire=DB8EAA&currStreakLabel=6F6870&sideLabels=6F6870&dates=8A828A" />
 </div>
