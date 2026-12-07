@@ -63,6 +63,7 @@ Meu primeiro projeto Front-end	Publicar, documentar e melhorar
   <img alt="galaga contribution graph" src="https://githubusercontent.com">
 </picture>
 
+
   <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1&pause=999999&color=D98EAA&center=false&vCenter=true&width=300&lines=Particular" />
 
 Tenho 18 anos, já fui muito viciada em fazer vários cursos, creio que possuo uns 20 certificados. sou faixa preta internacional de taekwondo, e competia bastante quando praticava. Gosto de ser desenrolada em tudo, se eu não sei de algo, eu pesquiso, tento aprender, e pergunto. Tenho Grey's anatomy como minha série de conforto. Adoro a complexibilidade o desenvolvimento dos personagens.
