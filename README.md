@@ -32,7 +32,7 @@ Meu primeiro projeto Front-end	Publicar, documentar e melhorar
 📊 GitHub em números
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=20&duration=1&pause=999999&color=D98EAA&left=false&vLeft=true&width=200&lines=Programas+e+linguagens+que+eu+estou+aprendendo" />
+  <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=20&duration=1&pause=999999&color=D98EAA&left=false&vLeft=true&width=500&lines=Programas+e+linguagens+que+eu+estou+aprendendo" />
 </p>
 </p><div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
@@ -56,6 +56,14 @@ Meu primeiro projeto Front-end	Publicar, documentar e melhorar
 <p>Estruturação de páginas	Node.js</p>
 <p>Estilização e responsividade:	React</p>
 <p></p>
+
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anaxzh/anaxzh/pacman-output/galaga-contribution-graph-dark.svg?game=galaga">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anaxzh/anaxzh/pacman-output/galaga-contribution-graph.svg?game=galaga">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/anaxzh/anaxzh/pacman-output/galaga-contribution-graph.svg?game=galaga">
+</picture>
+
+###
 
   <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1&pause=999999&color=D98EAA&center=false&vCenter=true&width=300&lines=Particular" />
 
