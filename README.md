@@ -13,9 +13,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1&pause=999999&color=D98EAA&center=false&vCenter=true&width=300&lines=Sobre+mim" />
 </p>
 
-Oi! Eu me chamo Ana Carolina Teixeira Barboza, e conhecida como "oceannac". Sou estudante e iniciante na área de programação, estou aprendendo HTML, CSS, JavaScript, Node.js, React e trabalhando com Front-end.
+Oi!! Eu me chamo Ana Carolina. Sou estudante e iniciante na área de programação, estou aprendendo HTML, CSS, JavaScript, Node.js, React e trabalhando em projetos com Front-end.
 
-Gosto de aprender na prática, entender como as coisas funcionam e transformar ideias em interfaces. No momento, estou fortalecendo minha base em HTML e CSS e dando os próximos passos com JavaScript, Node.js e React.
+Gosto de aprender na prática, entender como as coisas funcionam e transformar as minhas ideias em interfaces. No momento, estou fortalecendo minha base em HTML e CSS e prosseguindo com JavaScript, Node.js e React.
 
 Como estou no começo, ainda erro muito, e muitas vezes não compreendo oq estou codando — e sinceramente, tudo bem. Quero aprender a construir projetos bem feitos do zero,, evoluir um pouco a cada código e compartilhar esse processo por aqui.
 <p></p>
