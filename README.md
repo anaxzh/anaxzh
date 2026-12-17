@@ -69,7 +69,7 @@ Onde me encontrar
   <img src="https://img.shields.io/badge/Instagram-oceannac_-E8A0B8?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
 <a href="https://www.linkedin.com/in/ana-carolina-teixeira-barboza-b016b2449/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-acarolina%20link-34323A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-acarolina%20-34323A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a></div><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&customColorList=24&section=footer" width="100%" />Obrigada por passar por aqui!
   
 <sub><img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=28&duration=1000&pause=1000&color=D98EAA&center=true&vCenter=true&width=600&lines=melhore%2C+evolue+e+transcenda" />
