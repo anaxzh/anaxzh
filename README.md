@@ -68,7 +68,7 @@ Onde me encontrar
 <div align="center"><a href="https://www.instagram.com/oceannac_/" target="_blank">
   <img src="https://img.shields.io/badge/Instagram-oceannac_-E8A0B8?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
-<a href="https://www.linkedin.com/" target="_blank">
+<a href="https://www.linkedin.com/in/ana-carolina-teixeira-barboza-b016b2449/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-adicionar%20link-34323A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a></div><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&customColorList=24&section=footer" width="100%" />Obrigada por passar por aqui!
   
